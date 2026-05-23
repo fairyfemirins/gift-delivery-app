@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>Send a Gift</h2>
+    <form method="POST">
+        <h3>Your Details</h3>
+        <label>Name: <input type="text" name="sender_name" required></label>
+        <label>Email: <input type="email" name="sender_email" required></label>
+        <label>Phone: <input type="tel" name="sender_phone" required></label>
+        <label>Address: <textarea name="sender_address" required></textarea></label>
+
+        <h3>Recipient Details</h3>
+        <label>Name: <input type="text" name="recipient_name" required></label>
+        <label>Address: <textarea name="recipient_address" required></textarea></label>
+
+        <h3>Gift Details</h3>
+        <label>Description: <textarea name="description" required></textarea></label>
+        <label>Delivery Instructions: <textarea name="delivery_instructions"></textarea></label>
+
+        <button type="submit">Submit Gift</button>
+    </form>
+{% endblock %}
